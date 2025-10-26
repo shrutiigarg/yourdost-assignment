@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Buy almond milk",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Dog",
+    "completed": false
+  }
+]
